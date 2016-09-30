@@ -25,6 +25,11 @@ DEMOGRAPHICS
 ----------------------------------
 - [User Information](User Information) 
 
+DEBUG & VERIFY
+----------------------------------
+- [Debugging](Debugging)  
+- [Verify Implementation](Verify Implementation)  
+
 FUNCTIONS
 ----------------------------------
 - [Available Functions](Available Functions)
