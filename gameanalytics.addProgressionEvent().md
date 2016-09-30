@@ -25,33 +25,33 @@ Optional parameters:
 ``````lua
 local gameanalytics = require 'plugin.gameanalytics'
 
-ga.addProgressionEvent {
+gameanalytics.addProgressionEvent {
     progressionStatus = "Start",
     progression01 = "world01"
 }
-ga.addProgressionEvent {
+gameanalytics.addProgressionEvent {
     progressionStatus = "Complete",
     progression01 = "world01",
     score = 100
 }
-ga.addProgressionEvent {
+gameanalytics.addProgressionEvent {
     progressionStatus = "Fail",
     progression01 = "world01",
     progression02 = "level01"
 }
-ga.addProgressionEvent {
+gameanalytics.addProgressionEvent {
     progressionStatus = "Complete",
     progression01 = "world01",
     progression02 = "level01",
     score = 100
 }
-ga.addProgressionEvent {
+gameanalytics.addProgressionEvent {
     progressionStatus = "Start",
     progression01 = "world01",
     progression02 = "level01",
     progression03 = "phase01"
 }
-ga.addProgressionEvent {
+gameanalytics.addProgressionEvent {
     progressionStatus = "Complete",
     progression01 = "world01",
     progression02 = "level01",
