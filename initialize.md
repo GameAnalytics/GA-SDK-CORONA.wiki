@@ -11,8 +11,8 @@ Initializes the GameAnalytics plugin. No configuration calls can be made after t
 
 #### options <small>(required)</small>
 _[Table](http://docs.coronalabs.com/api/type/Table.html)._ Required paramaters: 
-* **gameKey** (game key of your game, [String](http://docs.coronalabs.com/api/type/String.html))
-* **gameSecret** (secret key of your game, [String](http://docs.coronalabs.com/api/type/String.html)) 
+* **gameKey** ([String](http://docs.coronalabs.com/api/type/String.html)): game key of your game
+* **gameSecret** ([String](http://docs.coronalabs.com/api/type/String.html)): (secret key of your game 
 
 Both keys can be found by logging into your GameAnalytics account [here](https://go.gameanalytics.com/login).
 
