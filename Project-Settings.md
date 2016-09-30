@@ -28,4 +28,4 @@ android =
 ``````
 
 <br><br>
-[**NEXT &nbsp;→**](Project Settings)
+[**NEXT &nbsp;→**](Available Functions)
