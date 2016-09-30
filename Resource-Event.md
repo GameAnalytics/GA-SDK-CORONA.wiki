@@ -65,7 +65,7 @@ gameanalytics.addResourceEvent {
 
 <br>
 
-Read more about gameanalytics.addResourceEvent() [here](gameanalytics.addResourceEvent()).
+Go to [gameanalytics.addResourceEvent()](gameanalytics.addResourceEvent()) for more information on how to send a resource event.
 
 <br>
 > :warning:<br>
