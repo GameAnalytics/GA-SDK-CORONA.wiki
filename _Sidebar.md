@@ -30,6 +30,13 @@ DEBUG & VERIFY
 - [Debugging](Debugging)  
 - [Verify Implementation](Verify Implementation)  
 
+HOW DOES IT WORK?
+----------------------------------
+- [Session Handling](Session Handling)   
+- [Thread Handling](Thread Handling)
+- [There is more!](There is more!)   
+
 FUNCTIONS
 ----------------------------------
 - [Available Functions](Available Functions)
+<hr>
