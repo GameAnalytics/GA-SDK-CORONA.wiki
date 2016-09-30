@@ -1,8 +1,5 @@
 Before you can send events you have to call [gameanalytics.initialize()](gameanalytics.initialize()).
 
-###With activity
-Since version **2.1.0** of the SDK we recommend that you call this function to initialize, using the apps **main activity**, and the **game key** and **game secret** for your game. 
-
 ``` lua
 local gameanalytics = require 'plugin.gameanalytics'
 
