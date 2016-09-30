@@ -1,3 +1,5 @@
+Here is a list of available function in the GameAnalytics plugin:
+
 ##### [gameanalytics.configureAvailableCustomDimensions01()](configureAvailableCustomDimensions01.markdown)
 
 ##### [gameanalytics.configureAvailableCustomDimensions02()](configureAvailableCustomDimensions02.markdown)
