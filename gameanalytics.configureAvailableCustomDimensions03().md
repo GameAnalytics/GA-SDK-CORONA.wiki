@@ -1,8 +1,6 @@
-## gameanalytics.configureAvailableCustomDimensions03()
-
 ### Overview
 
-Defines the available dimensions for custom dimension 3. Must be called before [gameanalytics.initialize()](initialize) is called.
+Defines the available dimensions for custom dimension 3. Must be called before [gameanalytics.initialize()](gameanalytics.initialize()) is called.
 
 
 ### Syntax
@@ -22,4 +20,4 @@ gameanalytics.configureAvailableCustomDimensions03( {"horde", "alliance"} )
 ``````
 
 <br><br>
-[**NEXT &nbsp;→**](configureAvailableResourceCurrencies)
+[**NEXT &nbsp;→**](gameanalytics.configureAvailableResourceCurrencies())
