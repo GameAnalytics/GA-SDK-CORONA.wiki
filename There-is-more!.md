@@ -7,3 +7,6 @@ Please create a [support ticket](http://support.gameanalytics.com/hc/en-us/reque
 
 <br>
 We hope you enjoy our service!
+
+<br><br>
+[**NEXT &nbsp;→**](Download & Installation)
