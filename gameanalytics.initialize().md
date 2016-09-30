@@ -27,4 +27,4 @@ gameanalytics.initialize {
 ``````
 
 <br><br>
-[**NEXT &nbsp;→**](addBusinessEvent)
+[**NEXT &nbsp;→**](gameanalytics.addBusinessEvent())
