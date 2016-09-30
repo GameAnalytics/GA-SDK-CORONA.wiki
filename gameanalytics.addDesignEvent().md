@@ -22,10 +22,10 @@ Optional parameters:
 ``````lua
 local gameanalytics = require 'plugin.gameanalytics'
 
-ga.addDesignEvent {
+gameanalytics.addDesignEvent {
     eventId = "design:event"
 }
-ga.addDesignEvent {
+gameanalytics.addDesignEvent {
     eventId = "design:event",
     value = 10
 }
