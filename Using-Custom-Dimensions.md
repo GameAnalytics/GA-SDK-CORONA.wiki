@@ -13,9 +13,9 @@ Setting each custom dimension.
 ``` lua
 local gameanalytics = require 'plugin.gameanalytics'
 
-gameanalytics.setCustomDimension01("ninja");
-gameanalytics.setCustomDimension02("dolphin");
-gameanalytics.setCustomDimension03("horde");
+gameanalytics.setCustomDimension01("ninja")
+gameanalytics.setCustomDimension02("dolphin")
+gameanalytics.setCustomDimension03("horde")
 ```
 
 Go to [gameanalytics.setCustomDimension01()](gameanalytics.setCustomDimension01()), [gameanalytics.setCustomDimension02()](gameanalytics.setCustomDimension02()) or [gameanalytics.setCustomDimension03()](gameanalytics.setCustomDimension03()) for more information on how to set a custom dimension.
