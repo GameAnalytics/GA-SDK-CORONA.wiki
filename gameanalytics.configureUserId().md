@@ -1,8 +1,6 @@
-## gameanalytics.configureUserId()
-
 ### Overview
 
-Set a custom unique user_id identifying the user. Must be called before [gameanalytics.initialize()](initialize) is called.
+Set a custom unique user_id identifying the user. Must be called before [gameanalytics.initialize()](gameanalytics.initialize()) is called.
 
 
 ### Syntax
@@ -22,4 +20,4 @@ gameanalytics.configureUserId( "my_custom_id" )
 ``````
 
 <br><br>
-[**NEXT &nbsp;→**](initialize)
+[**NEXT &nbsp;→**](gameanalytics.initialize())
