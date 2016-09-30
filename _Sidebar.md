@@ -5,7 +5,7 @@ SETUP
 
 FUNCTIONS
 ----------------------------------
-[configureAvailableCustomDimensions01()](configureAvailableCustomDimensions01)
+[gameanalytics.configureAvailableCustomDimensions01()](configureAvailableCustomDimensions01)
 [gameanalytics.configureAvailableCustomDimensions02()](configureAvailableCustomDimensions02)
 [gameanalytics.configureAvailableCustomDimensions03()](configureAvailableCustomDimensions03)
 [gameanalytics.configureAvailableResourceCurrencies()](configureAvailableResourceCurrencies)
