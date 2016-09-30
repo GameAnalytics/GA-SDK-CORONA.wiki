@@ -9,11 +9,18 @@ Progression events are used to measure player progression in the game. They foll
 
 	gameanalytics.addProgressionEvent( options )
 
-#### options <small>(required)</small>
-_[Table](http://docs.coronalabs.com/api/type/Table.html)._ Required paramaters: **progressionStatus** (status of added progression, value must be 'Start', 'Complete' or 'Fail', [String](http://docs.coronalabs.com/api/type/String.html)) and **progression01** (1st progression e.g. world01, [String](http://docs.coronalabs.com/api/type/String.html)). Optional parameters: **progression02** (2nd progression e.g. level01, [String](http://docs.coronalabs.com/api/type/String.html)), **progression03** (3rd progression e.g. phase01, [String](http://docs.coronalabs.com/api/type/String.html)) and **score** (the player's score, [Number](http://docs.coronalabs.com/api/type/Number.html)).
+#### options <sup>(required)</sup>
+_[Table](http://docs.coronalabs.com/api/type/Table.html)._ Required paramaters: 
+* **progressionStatus** ([String](http://docs.coronalabs.com/api/type/String.html)): status of added progression, value must be 'Start', 'Complete' or 'Fail' 
+* **progression01** ([String](http://docs.coronalabs.com/api/type/String.html)): 1st progression e.g. world01
+
+Optional parameters: 
+* **progression02** ([String](http://docs.coronalabs.com/api/type/String.html)): 2nd progression e.g. level01 
+* **progression03** ([String](http://docs.coronalabs.com/api/type/String.html)): 3rd progression e.g. phase01 
+* **score** ([Number](http://docs.coronalabs.com/api/type/Number.html)): the player's score
 
 
-## Examples
+### Examples
 
 ``````lua
 local gameanalytics = require 'plugin.gameanalytics'
