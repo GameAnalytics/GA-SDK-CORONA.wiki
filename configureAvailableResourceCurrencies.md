@@ -2,7 +2,7 @@
 
 ### Overview
 
-Defines the available resource currencies. Must be called before [gameanalytics.initialize()](initialize.markdown) is called.
+Defines the available resource currencies. Must be called before [gameanalytics.initialize()](initialize) is called.
 
 
 ### Syntax
