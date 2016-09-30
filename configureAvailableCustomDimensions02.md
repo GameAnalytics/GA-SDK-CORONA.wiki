@@ -18,3 +18,6 @@ local gameanalytics = require 'plugin.gameanalytics'
 
 gameanalytics.configureAvailableCustomDimensions02( {"whale", "dolphin"} )
 ``````
+
+<br><br>
+[**NEXT &nbsp;→**](configureAvailableCustomDimensions03)
