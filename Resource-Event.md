@@ -1,4 +1,4 @@
-Resource events are used to register the flow of your in-game economy (virtual currencies) - the **sink** (subtract) and the **source** (add) for each virtual currency.
+Resource events are used to register the flow of your in-game economy (virtual currencies) - the **Sink** (subtract) and the **Source** (add) for each virtual currency.
 
 >:information_source:  <br>
 >Before calling the resource event it is needed to specify what discrete values can be used for currencies and item types in the [Configuration phase](Configuration).
