@@ -9,7 +9,7 @@ Resources events are used to track your in-game economy. From setting up the eve
 
 	gameanalytics.addResourceEvent( options )
 
-#### options <small>(required)</small>
+#### options <sup>(required)</sup>
 _[Table](http://docs.coronalabs.com/api/type/Table.html)._ Required paramaters: 
 * **flowType** ([String](http://docs.coronalabs.com/api/type/String.html)): Add ('Source') or substract ('Sink') resource, value must be 'Source' or 'Sink'
 * **currency** ([String](http://docs.coronalabs.com/api/type/String.html)): one of the available resource currencies 
