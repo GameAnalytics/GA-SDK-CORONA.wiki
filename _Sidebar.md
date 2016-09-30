@@ -40,4 +40,3 @@ HOW DOES IT WORK?
 FUNCTIONS
 ----------------------------------
 - [Available Functions](Available Functions)
-<hr>
