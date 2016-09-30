@@ -7,7 +7,7 @@ Defines the available dimensions for custom dimension 1. Must be called before [
 
     gameanalytics.configureAvailableCustomDimensions01( dimensions )
 
-##### dimensions <small>(required)</small>
+##### dimensions <sup>(required)</sup>
 _[Table](http://docs.coronalabs.com/api/type/Table.html)._ List of available dimensions of custom dimension 1. All elements of the table must be strings and non-empty. Table size must maximum be 20 and each string must maximum be of length 32.
 
 
