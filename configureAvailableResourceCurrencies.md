@@ -18,3 +18,6 @@ local gameanalytics = require 'plugin.gameanalytics'
 
 gameanalytics.configureAvailableResourceCurrencies( {"gems", "gold"} )
 ``````
+
+<br><br>
+[**NEXT &nbsp;→**](configureAvailableResourceItemTypes)
