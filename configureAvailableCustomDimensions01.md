@@ -1,4 +1,7 @@
-## Overview
+## gameanalytics.configureAvailableCustomDimensions01()
+---
+
+### Overview
 
 Defines the available dimensions for custom dimension 1. Must be called before [gameanalytics.initialize()](initialize.markdown) is called.
 
