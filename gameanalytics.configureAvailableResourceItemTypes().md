@@ -1,8 +1,6 @@
-## gameanalytics.configureAvailableResourceItemTypes()
-
 ### Overview
 
-Defines the available resource item types. Must be called before [gameanalytics.initialize()](initialize) is called.
+Defines the available resource item types. Must be called before [gameanalytics.initialize()](gameanalytics.initialize()) is called.
 
 
 ### Syntax
@@ -22,4 +20,4 @@ gameanalytics.configureAvailableResourceItemTypes( {"boost", "lives"} )
 ``````
 
 <br><br>
-[**NEXT &nbsp;→**](configureBuild)
+[**NEXT &nbsp;→**](gameanalytics.configureBuild())
