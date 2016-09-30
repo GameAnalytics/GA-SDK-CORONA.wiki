@@ -8,35 +8,64 @@ Resource events are used to register the flow of your in-game economy (virtual c
 ``` lua
 local gameanalytics = require 'plugin.gameanalytics'
 
-gameanalytics.addResourceEvent("Source", "Gems", 400, "IAP", "Coins400");
+gameanalytics.addResourceEvent {
+    flowType = "Source",
+    currency = "Gems",
+    amount = 400,
+    itemType = "IAP",
+    itemId = "Coins400"
+}
 ````
 
 **sink** (subtract) Gem currency to buy an item.
-``` java
-GameAnalytics.addResourceEventWithFlowType(GAResourceFlowType.Sink, "Gems", 400, "Weapons", "SwordOfFire");
+``` lua
+local gameanalytics = require 'plugin.gameanalytics'
+
+gameanalytics.addResourceEvent {
+    flowType = "Sink",
+    currency = "Gems",
+    amount = 400,
+    itemType = "Weapons",
+    itemId = "SwordOfFire"
+}
 ````
 
 **sink** (subtract) Gem currency to **source** (buy) some amount of another virtual currency (BeamBooster).
-``` java
-GameAnalytics.addResourceEventWithFlowType(GAResourceFlowType.Sink, "Gems", 100, "Boosters", "BeamBooster5Pack");
+``` lua
+local gameanalytics = require 'plugin.gameanalytics'
 
-GameAnalytics.addResourceEventWithFlowType(GAResourceFlowType.Source, "BeamBooster", 5, "Gems", "BeamBooster5Pack");
+gameanalytics.addResourceEvent {
+    flowType = "Sink",
+    currency = "Gems",
+    amount = 100,
+    itemType = "Boosters",
+    itemId = "BeamBooster5Pack"
+}
+gameanalytics.addResourceEvent {
+    flowType = "Source",
+    currency = "BeamBooster",
+    amount = 5,
+    itemType = "Gems",
+    itemId = "BeamBooster5Pack"
+}
 ````
 
 **sink** (subtract) 3 BeamBooster currency that were used during a level.
-``` java
-GameAnalytics.addResourceEventWithFlowType(GAResourceFlowType.Sink, "BeamBooster", 3, "Gameplay", "BeamBooster5Pack");
+``` lua
+local gameanalytics = require 'plugin.gameanalytics'
+
+gameanalytics.addResourceEvent {
+    flowType = "Sink",
+    currency = "BeamBooster",
+    amount = 3,
+    itemType = "Gameplay",
+    itemId = "BeamBooster5Pack"
+}
 ```
 
 <br>
 
-Field         | Type    | Description | Example
-:------------ | :------- | :------------- | :-----------
-flowType      | enum    | A defined enum for sourcing and sinking resources. | GAResourceFlowType.Sink
-currency      | string  | The resource type/currency to track. Has to be one of the [configured available resource currencies](Configuration).<br>This string can only contain [A-Za-z] characters. | Gems, BeamBoosters, Coins
-amount        | float   | Amount sourced or sinked. 0 or negative numbers are not allowed. | 100.0
-itemType      | string  | For **sink** events it can describe an item category you are buying (Weapons) or a place (Gameplay) the currency was consumed. For **source** events it can describe how the currency was gained. For example "IAP" (for in-app purchase) or from using another currency (Gems). Has to be one of the [configured available itemTypes](Configuration). | Weapons, IAP, Gameplay, Boosters 
-itemId        | string  | For **sink** events it can describe the specific item (SwordOfFire) gained. If consumed during Gameplay you can simply use "Consumed". For **source** events it describes how the player got the added currency. This could be buying a pack (BoosterPack5) or earned through Gameplay when completing a level (LevelEnd). | BoosterPack5, SwordOfFire, LevelEnd, Coins400
+Read more about gameanalytics.addResourceEvent() [here](gameanalytics.addResourceEvent()).
 
 <br>
 > :warning:<br>
