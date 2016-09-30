@@ -5,27 +5,4 @@ SETUP
 
 FUNCTIONS
 ----------------------------------
-<sup>[configureAvailableCustomDimensions01()](configureAvailableCustomDimensions01)</sup><br>
-<sup>[configureAvailableCustomDimensions02()](configureAvailableCustomDimensions02)</sup><br>
-<sup>[configureAvailableCustomDimensions03()](configureAvailableCustomDimensions03)</sup><br>
-<sup>[configureAvailableResourceCurrencies()](configureAvailableResourceCurrencies)</sup><br>
-<sup>[configureAvailableResourceItemTypes()](configureAvailableResourceItemTypes)</sup><br>
-<sup>[configureBuild()](configureBuild)</sup><br>
-<sup>[configureBuild()](configureUserId)</sup><br>
-<sup>[initialize()](initialize)</sup><br>
-<sup>[addBusinessEvent()](addBusinessEvent)</sup><br>
-<sup>[addResourceEvent()](addResourceEvent)</sup><br>
-<sup>[addProgressionEvent()](addProgressionEvent)</sup><br>
-<sup>[addDesignEvent()](addDesignEvent)</sup><br>
-<sup>[addErrorEvent()](addErrorEvent)</sup><br>
-<sup>[setEnabledInfoLog()](setEnabledInfoLog)</sup><br>
-<sup>[setEnabledVerboseLog()](setEnabledVerboseLog)</sup><br>
-<sup>[setEnabledManualSessionHandling()](setEnabledManualSessionHandling)</sup><br>
-<sup>[setCustomDimension01()](setCustomDimension01)</sup><br>
-<sup>[setCustomDimension02()](setCustomDimension02)</sup><br>
-<sup>[setCustomDimension03()](setCustomDimension03)</sup><br>
-<sup>[setFacebookId()](setFacebookId)</sup><br>
-<sup>[setGender()](setGender)</sup><br>
-<sup>[setBirthYear()](setBirthYear)</sup><br>
-<sup>[startSession()](startSession)</sup><br>
-<sup>[endSession()](endSession)</sup>
+[Available Functions](Available Functions)
