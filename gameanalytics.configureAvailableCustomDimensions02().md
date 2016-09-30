@@ -1,5 +1,3 @@
-## gameanalytics.configureAvailableCustomDimensions02()
-
 ### Overview
 
 Defines the available dimensions for custom dimension 2. Must be called before [gameanalytics.initialize()](initialize) is called.
@@ -22,4 +20,4 @@ gameanalytics.configureAvailableCustomDimensions02( {"whale", "dolphin"} )
 ``````
 
 <br><br>
-[**NEXT &nbsp;→**](configureAvailableCustomDimensions03)
+[**NEXT &nbsp;→**](gameanalytics.configureAvailableCustomDimensions03())
