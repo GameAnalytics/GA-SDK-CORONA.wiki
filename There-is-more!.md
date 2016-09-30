@@ -9,4 +9,4 @@ Please create a [support ticket](http://support.gameanalytics.com/hc/en-us/reque
 We hope you enjoy our service!
 
 <br><br>
-[**NEXT &nbsp;→**](Download & Installation)
+[**NEXT &nbsp;→**](Available Functions)
