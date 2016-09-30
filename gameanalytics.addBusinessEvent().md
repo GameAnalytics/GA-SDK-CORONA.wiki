@@ -89,3 +89,6 @@ gameanalytics.addBusinessEvent {
     autoFetchReceipt = true
 }
 ``````
+
+<br><br>
+[**NEXT &nbsp;→**](gameanalytics.addResourceEvent())
