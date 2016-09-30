@@ -12,4 +12,4 @@ If you have any feedback / questions / bugreports then please do not hesitate to
 > Head over [here](http://go.gameanalytics.com/signup) and get your game keys!
 
 <br><br>
-[**NEXT &nbsp;→**](Download & Installation)
+[**NEXT &nbsp;→**](Project Settings)
