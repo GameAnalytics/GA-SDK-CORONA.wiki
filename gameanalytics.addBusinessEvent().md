@@ -24,7 +24,24 @@ Receipt validation in Corona is supported for the following stores.
 
 #### options <sup>(required)</sup>
 _[Table](http://docs.coronalabs.com/api/type/Table.html)._ Required parameters: 
-* **currency** (currency code in ISO 4217 format, e.g USD, [String](http://docs.coronalabs.com/api/type/String.html)), **itemType** (the type / category of the item, [String](http://docs.coronalabs.com/api/type/String.html)) and **itemId** (specific item bought, [String](http://docs.coronalabs.com/api/type/String.html)). Optional parameters (for both Android iOS): **cartType** (the game location of the purchase, [String](http://docs.coronalabs.com/api/type/String.html)) and **amount** (amount in **cents**, [Number](http://docs.coronalabs.com/api/type/Number.html)). Optional parameters (for Android): **receipt** (Android IAP receipt, must be base64 string, read more [here](https://developer.android.com/google/play/billing/billing_reference.html#getBuyIntent), [String](http://docs.coronalabs.com/api/type/String.html)) and **signature** (Android IAP signature, must be base64 string, read more [here](https://developer.android.com/google/play/billing/billing_reference.html#getBuyIntent), [String](http://docs.coronalabs.com/api/type/String.html)). Optional parameters (for iOS): **receipt** (App Store receipt, must be base64 string, read more [here](https://developer.apple.com/library/content/releasenotes/General/ValidateAppStoreReceipt/Chapters/ValidateRemotely.html), [String](http://docs.coronalabs.com/api/type/String.html)) and **autoFetchReceipt** (if true auto-fetch receipt, [Boolean](http://docs.coronalabs.com/api/type/Boolean.html)).
+* **currency** ([String](http://docs.coronalabs.com/api/type/String.html)): currency code in ISO 4217 format, e.g USD
+* **itemType** ([String](http://docs.coronalabs.com/api/type/String.html)): the type / category of the item
+* **itemId** ([String](http://docs.coronalabs.com/api/type/String.html)): specific item bought 
+
+Optional parameters (for both Android iOS):
+* **cartType** ([String](http://docs.coronalabs.com/api/type/String.html)): the game location of the purchase
+* **amount** ([Number](http://docs.coronalabs.com/api/type/Number.html)): amount in **cents** 
+* **receipt** ([String](http://docs.coronalabs.com/api/type/String.html)):
+  * Android:
+    * Android IAP receipt, must be base64 string, **signature also required when used, read more [here](https://developer.android.com/google/play/billing/billing_reference.html#getBuyIntent)
+  * iOS:
+    * App Store receipt, must be base64 string, read more [here](https://developer.apple.com/library/content/releasenotes/General/ValidateAppStoreReceipt/Chapters/ValidateRemotely.html)
+
+Optional parameters (for Android):
+* **signature** ([String](http://docs.coronalabs.com/api/type/String.html)): Android IAP signature, must be base64 string, required when using **receipt** read more [here](https://developer.android.com/google/play/billing/billing_reference.html#getBuyIntent)
+
+Optional parameters (for iOS): 
+* **autoFetchReceipt** ([Boolean](http://docs.coronalabs.com/api/type/Boolean.html)): if true auto-fetch receipt
 
 
 ## Examples
