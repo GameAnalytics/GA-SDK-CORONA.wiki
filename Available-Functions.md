@@ -47,6 +47,3 @@ Here is a list of available function in the GameAnalytics plugin:
 ##### [gameanalytics.startSession()](gameanalytics.startSession())
 
 ##### [gameanalytics.endSession()](gameanalytics.endSession())
-
-<br><br>
-[**NEXT &nbsp;→**](Available Functions)
