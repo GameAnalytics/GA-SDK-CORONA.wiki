@@ -1,5 +1,3 @@
-## gameanalytics.initialize()
-
 ### Overview
 
 Initializes the GameAnalytics plugin. No configuration calls can be made after this method has been called.
