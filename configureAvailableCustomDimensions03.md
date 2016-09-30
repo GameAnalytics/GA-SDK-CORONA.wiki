@@ -1,4 +1,4 @@
-## gameanalytics.configureAvailableCustomDimensions01()
+## gameanalytics.configureAvailableCustomDimensions03()
 
 ### Overview
 
