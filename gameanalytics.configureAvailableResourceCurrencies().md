@@ -1,8 +1,6 @@
-## gameanalytics.configureAvailableResourceCurrencies()
-
 ### Overview
 
-Defines the available resource currencies. Must be called before [gameanalytics.initialize()](initialize) is called.
+Defines the available resource currencies. Must be called before [gameanalytics.initialize()](gameanalytics.initialize()) is called.
 
 
 ### Syntax
@@ -22,4 +20,4 @@ gameanalytics.configureAvailableResourceCurrencies( {"gems", "gold"} )
 ``````
 
 <br><br>
-[**NEXT &nbsp;→**](configureAvailableResourceItemTypes)
+[**NEXT &nbsp;→**](gameanalytics.configureAvailableResourceItemTypes())
