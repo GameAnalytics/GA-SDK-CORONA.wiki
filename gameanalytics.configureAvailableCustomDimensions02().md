@@ -1,6 +1,6 @@
 ### Overview
 
-Defines the available dimensions for custom dimension 2. Must be called before [gameanalytics.initialize()](initialize) is called.
+Defines the available dimensions for custom dimension 2. Must be called before [gameanalytics.initialize()](gameanalytics.initialize()) is called.
 
 
 ### Syntax
