@@ -13,3 +13,6 @@ settings =
     },      
 }
 ``````
+
+<br><br>
+[**NEXT &nbsp;→**](Project Settings)
