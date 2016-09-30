@@ -14,7 +14,7 @@ settings =
 }
 ``````
 
-> info:
+> :bulb:<br>
 > For Android, the following permissions/features are automatically added when using this plugin:
 ``````
 android =
