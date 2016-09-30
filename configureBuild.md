@@ -2,7 +2,7 @@
 
 ### Overview
 
-Sets the app build version. Must be called before [gameanalytics.initialize()](initialize.markdown) is called.
+Sets the app build version. Must be called before [gameanalytics.initialize()](initialize) is called.
 
 
 ### Syntax
