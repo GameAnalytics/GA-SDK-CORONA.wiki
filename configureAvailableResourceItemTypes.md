@@ -1,4 +1,4 @@
-# gameanalytics.configureAvailableResourceItemTypes()
+## gameanalytics.configureAvailableResourceItemTypes()
 
 ## Overview
 
