@@ -7,7 +7,7 @@ Set a custom unique user_id identifying the user. Must be called before [gameana
 
     gameanalytics.configureUserId( id )
 
-##### build <sup>(required)</sup>
+##### id <sup>(required)</sup>
 _[String](http://docs.coronalabs.com/api/type/String.html)._ The custom id. Must be non-empty.
 
 
