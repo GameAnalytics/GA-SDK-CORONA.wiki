@@ -14,5 +14,18 @@ settings =
 }
 ``````
 
+> info:
+> For Android, the following permissions/features are automatically added when using this plugin:
+``````
+android =
+{
+    usesPermissions =
+    {
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE"
+    },
+},
+``````
+
 <br><br>
 [**NEXT &nbsp;→**](Project Settings)
