@@ -22,7 +22,7 @@ Optional parameters:
 ``````lua
 local gameanalytics = require 'plugin.gameanalytics'
 
-ga.addErrorEvent {
+gameanalytics.addErrorEvent {
     severity = "Critical",
     message = "This is a message!!"
 }
