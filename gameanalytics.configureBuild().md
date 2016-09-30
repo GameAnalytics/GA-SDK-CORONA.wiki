@@ -1,8 +1,6 @@
-## gameanalytics.configureBuild()
-
 ### Overview
 
-Sets the app build version. Must be called before [gameanalytics.initialize()](initialize) is called.
+Sets the app build version. Must be called before [gameanalytics.initialize()](gameanalytics.initialize()) is called.
 
 
 ### Syntax
@@ -22,4 +20,4 @@ gameanalytics.configureBuild( "0.1.0" )
 ``````
 
 <br><br>
-[**NEXT &nbsp;→**](configureUserId)
+[**NEXT &nbsp;→**](gameanalytics.configureUserId())
