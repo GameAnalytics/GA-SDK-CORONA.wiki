@@ -31,3 +31,6 @@ ga.addResourceEvent {
     itemId = "5lives"
 }
 ``````
+
+<br><br>
+[**NEXT &nbsp;→**](Available Functions)
