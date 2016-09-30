@@ -17,27 +17,23 @@ gameanalytics.setGender("female")
 ```
 
 Set birthyear.
-``` java
-GameAnalytics.setBirthYear(1980);
+``` lua
+local gameanalytics = require 'plugin.gameanalytics'
+
+gameanalytics.setBirthYear(1980)
 ```
 
 Set Facebook ID.
-``` java
-GameAnalytics.setFacebookId("123456789012345");
+``` lua
+local gameanalytics = require 'plugin.gameanalytics'
+
+gameanalytics.setFacebookId("123456789012345")
 ```
 
 <br>
 
-Field        | Type     | Description | Example 
-:------------| :------- | :------------- | :---------
-gender       | string   | Gender of player. | female,  male
-birthYear    | integer   | The year the player was born. | 1980
-facebookId   | string   | Facebook Id of the player. | 123456789012345
 
-<!--
-<br>
-> :information_source:  
-> Read more about user information [here](www.gameanalytics.com)
--->
+
+
 <br><br>
 [**NEXT &nbsp;→**](Debugging)
