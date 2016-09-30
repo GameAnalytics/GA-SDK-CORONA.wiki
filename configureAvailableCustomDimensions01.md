@@ -20,4 +20,4 @@ gameanalytics.configureAvailableCustomDimensions01( {"ninja", "samurai"} )
 ``````
 
 <br><br>
-[**INDEX**](Available Functions) [**NEXT &nbsp;→**](configureAvailableCustomDimensions02)
+[**NEXT &nbsp;→**](configureAvailableCustomDimensions02)
