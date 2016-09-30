@@ -2,8 +2,6 @@
 
 Add new progression event. Can first be called after [gameanalytics.initialize()](gameanalytics.initialize()) is called.
 
-Progression events are used to measure player progression in the game. They follow a 3 tier hierarchy structure (world, level and phase) to indicate a player's path or place.
-
 
 ### Syntax
 
