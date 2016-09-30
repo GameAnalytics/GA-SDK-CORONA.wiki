@@ -23,7 +23,7 @@ _[Table](http://docs.coronalabs.com/api/type/Table.html)._ Required paramaters:
 ``````lua
 local gameanalytics = require 'plugin.gameanalytics'
 
-ga.addResourceEvent {
+gameanalytics.addResourceEvent {
     flowType = "Sink",
     currency = "gold",
     amount = 10,
