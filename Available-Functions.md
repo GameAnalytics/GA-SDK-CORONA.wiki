@@ -1,52 +1,52 @@
 Here is a list of available function in the GameAnalytics plugin:
 
-##### [gameanalytics.configureAvailableCustomDimensions01()](configureAvailableCustomDimensions01)
+##### [gameanalytics.configureAvailableCustomDimensions01()](gameanalytics.configureAvailableCustomDimensions01())
 
-##### [gameanalytics.configureAvailableCustomDimensions02()](configureAvailableCustomDimensions02)
+##### [gameanalytics.configureAvailableCustomDimensions02()](gameanalytics.configureAvailableCustomDimensions02())
 
-##### [gameanalytics.configureAvailableCustomDimensions03()](configureAvailableCustomDimensions03)
+##### [gameanalytics.configureAvailableCustomDimensions03()](gameanalytics.configureAvailableCustomDimensions03())
 
-##### [gameanalytics.configureAvailableResourceCurrencies()](configureAvailableResourceCurrencies)
+##### [gameanalytics.configureAvailableResourceCurrencies()](gameanalytics.configureAvailableResourceCurrencies())
 
-##### [gameanalytics.configureAvailableResourceItemTypes()](configureAvailableResourceItemTypes)
+##### [gameanalytics.configureAvailableResourceItemTypes()](gameanalytics.configureAvailableResourceItemTypes())
 
-##### [gameanalytics.configureBuild()](configureBuild)
+##### [gameanalytics.configureBuild()](gameanalytics.configureBuild())
 
-##### [gameanalytics.configureBuild()](configureUserId)
+##### [gameanalytics.configureUserId()](gameanalytics.configureUserId())
 
-##### [gameanalytics.initialize()](initialize)
+##### [gameanalytics.initialize()](gameanalytics.initialize())
 
-##### [gameanalytics.addBusinessEvent()](addBusinessEvent)
+##### [gameanalytics.addBusinessEvent()](gameanalytics.addBusinessEvent())
 
-##### [gameanalytics.addResourceEvent()](addResourceEvent)
+##### [gameanalytics.addResourceEvent()](gameanalytics.addResourceEvent())
 
-##### [gameanalytics.addProgressionEvent()](addProgressionEvent)
+##### [gameanalytics.addProgressionEvent()](gameanalytics.addProgressionEvent())
 
-##### [gameanalytics.addDesignEvent()](addDesignEvent)
+##### [gameanalytics.addDesignEvent()](gameanalytics.addDesignEvent())
 
-##### [gameanalytics.addErrorEvent()](addErrorEvent)
+##### [gameanalytics.addErrorEvent()](gameanalytics.addErrorEvent())
 
-##### [gameanalytics.setEnabledInfoLog()](setEnabledInfoLog)
+##### [gameanalytics.setEnabledInfoLog()](gameanalytics.setEnabledInfoLog())
 
-##### [gameanalytics.setEnabledVerboseLog()](setEnabledVerboseLog)
+##### [gameanalytics.setEnabledVerboseLog()](gameanalytics.setEnabledVerboseLog())
 
-##### [gameanalytics.setEnabledManualSessionHandling()](setEnabledManualSessionHandling)
+##### [gameanalytics.setEnabledManualSessionHandling()](gameanalytics.setEnabledManualSessionHandling())
 
-##### [gameanalytics.setCustomDimension01()](setCustomDimension01)
+##### [gameanalytics.setCustomDimension01()](gameanalytics.setCustomDimension01())
 
-##### [gameanalytics.setCustomDimension02()](setCustomDimension02)
+##### [gameanalytics.setCustomDimension02()](gameanalytics.setCustomDimension02())
 
-##### [gameanalytics.setCustomDimension03()](setCustomDimension03)
+##### [gameanalytics.setCustomDimension03()](gameanalytics.setCustomDimension03())
 
-##### [gameanalytics.setFacebookId()](setFacebookId)
+##### [gameanalytics.setFacebookId()](gameanalytics.setFacebookId())
 
-##### [gameanalytics.setGender()](setGender)
+##### [gameanalytics.setGender()](gameanalytics.setGender())
 
-##### [gameanalytics.setBirthYear()](setBirthYear)
+##### [gameanalytics.setBirthYear()](gameanalytics.setBirthYear())
 
-##### [gameanalytics.startSession()](startSession)
+##### [gameanalytics.startSession()](gameanalytics.startSession())
 
-##### [gameanalytics.endSession()](endSession)
+##### [gameanalytics.endSession()](gameanalytics.endSession())
 
 <br><br>
 [**NEXT &nbsp;→**](Available Functions)
