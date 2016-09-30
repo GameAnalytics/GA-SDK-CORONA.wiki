@@ -59,3 +59,6 @@ ga.addProgressionEvent {
     score = 100
 }
 ``````
+
+<br><br>
+[**NEXT &nbsp;→**](gameanalytics.addDesignEvent())
