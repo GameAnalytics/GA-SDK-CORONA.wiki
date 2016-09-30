@@ -1,49 +1,49 @@
 Here is a list of available function in the GameAnalytics plugin:
 
-##### [gameanalytics.configureAvailableCustomDimensions01()](configureAvailableCustomDimensions01.markdown)
+##### [gameanalytics.configureAvailableCustomDimensions01()](configureAvailableCustomDimensions01)
 
-##### [gameanalytics.configureAvailableCustomDimensions02()](configureAvailableCustomDimensions02.markdown)
+##### [gameanalytics.configureAvailableCustomDimensions02()](configureAvailableCustomDimensions02)
 
-##### [gameanalytics.configureAvailableCustomDimensions03()](configureAvailableCustomDimensions03.markdown)
+##### [gameanalytics.configureAvailableCustomDimensions03()](configureAvailableCustomDimensions03)
 
-##### [gameanalytics.configureAvailableResourceCurrencies()](configureAvailableResourceCurrencies.markdown)
+##### [gameanalytics.configureAvailableResourceCurrencies()](configureAvailableResourceCurrencies)
 
-##### [gameanalytics.configureAvailableResourceItemTypes()](configureAvailableResourceItemTypes.markdown)
+##### [gameanalytics.configureAvailableResourceItemTypes()](configureAvailableResourceItemTypes)
 
-##### [gameanalytics.configureBuild()](configureBuild.markdown)
+##### [gameanalytics.configureBuild()](configureBuild)
 
-##### [gameanalytics.configureBuild()](configureUserId.markdown)
+##### [gameanalytics.configureBuild()](configureUserId)
 
-##### [gameanalytics.initialize()](initialize.markdown)
+##### [gameanalytics.initialize()](initialize)
 
-##### [gameanalytics.addBusinessEvent()](addBusinessEvent.markdown)
+##### [gameanalytics.addBusinessEvent()](addBusinessEvent)
 
-##### [gameanalytics.addResourceEvent()](addResourceEvent.markdown)
+##### [gameanalytics.addResourceEvent()](addResourceEvent)
 
-##### [gameanalytics.addProgressionEvent()](addProgressionEvent.markdown)
+##### [gameanalytics.addProgressionEvent()](addProgressionEvent)
 
-##### [gameanalytics.addDesignEvent()](addDesignEvent.markdown)
+##### [gameanalytics.addDesignEvent()](addDesignEvent)
 
-##### [gameanalytics.addErrorEvent()](addErrorEvent.markdown)
+##### [gameanalytics.addErrorEvent()](addErrorEvent)
 
-##### [gameanalytics.setEnabledInfoLog()](setEnabledInfoLog.markdown)
+##### [gameanalytics.setEnabledInfoLog()](setEnabledInfoLog)
 
-##### [gameanalytics.setEnabledVerboseLog()](setEnabledVerboseLog.markdown)
+##### [gameanalytics.setEnabledVerboseLog()](setEnabledVerboseLog)
 
-##### [gameanalytics.setEnabledManualSessionHandling()](setEnabledManualSessionHandling.markdown)
+##### [gameanalytics.setEnabledManualSessionHandling()](setEnabledManualSessionHandling)
 
-##### [gameanalytics.setCustomDimension01()](setCustomDimension01.markdown)
+##### [gameanalytics.setCustomDimension01()](setCustomDimension01)
 
-##### [gameanalytics.setCustomDimension02()](setCustomDimension02.markdown)
+##### [gameanalytics.setCustomDimension02()](setCustomDimension02)
 
-##### [gameanalytics.setCustomDimension03()](setCustomDimension03.markdown)
+##### [gameanalytics.setCustomDimension03()](setCustomDimension03)
 
-##### [gameanalytics.setFacebookId()](setFacebookId.markdown)
+##### [gameanalytics.setFacebookId()](setFacebookId)
 
-##### [gameanalytics.setGender()](setGender.markdown)
+##### [gameanalytics.setGender()](setGender)
 
-##### [gameanalytics.setBirthYear()](setBirthYear.markdown)
+##### [gameanalytics.setBirthYear()](setBirthYear)
 
-##### [gameanalytics.startSession()](startSession.markdown)
+##### [gameanalytics.startSession()](startSession)
 
-##### [gameanalytics.endSession()](endSession.markdown)
+##### [gameanalytics.endSession()](endSession)
