@@ -32,7 +32,7 @@ gameanalytics.setFacebookId("123456789012345")
 
 <br>
 
-
+Go to [gameanalytics.setGender()](gameanalytics.setGender()), [gameanalytics.setBirthYear()](gameanalytics.setBirthYear()) or [gameanalytics.setFacebookId()](gameanalytics.setFacebookId()) for more information on how to use these functions.
 
 
 <br><br>
