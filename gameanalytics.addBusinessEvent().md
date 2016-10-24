@@ -43,35 +43,39 @@ gameanalytics.addBusinessEvent {
 }
 
 -- Validated business event (for Android)
-gameanalytics.addBusinessEvent {
-    currency = "USD",
-    amount = 100,
-    itemType = "boost",
-    itemId = "megaBoost",
-    cartType = "shop",
-    receipt = "<your_iap_receipt_goes_here>",
-    signature = "<your_iap_signature_goes_here>"
-}
+if(system.getInfo("platformName") == "Android") then
+    gameanalytics.addBusinessEvent {
+        currency = "USD",
+        amount = 100,
+        itemType = "boost",
+        itemId = "megaBoost",
+        cartType = "shop",
+        receipt = "<your_iap_receipt_goes_here>",
+        signature = "<your_iap_signature_goes_here>"
+   }
+end
 
 -- Validated business event (for iOS)
-gameanalytics.addBusinessEvent {
-    currency = "USD",
-    amount = 100,
-    itemType = "boost",
-    itemId = "megaBoost",
-    cartType = "shop",
-    receipt = "<your_iap_receipt_goes_here>"
-}
+if(system.getInfo("platformName") == "iOS") then
+    gameanalytics.addBusinessEvent {
+        currency = "USD",
+        amount = 100,
+        itemType = "boost",
+        itemId = "megaBoost",
+        cartType = "shop",
+        receipt = "<your_iap_receipt_goes_here>"
+    }
 
--- Validated business event using auto-fetch receipt (for iOS)
-gameanalytics.addBusinessEvent {
-    currency = "USD",
-    amount = 100,
-    itemType = "boost",
-    itemId = "megaBoost",
-    cartType = "shop",
-    autoFetchReceipt = true
-}
+    -- Validated business event using auto-fetch receipt (for iOS)
+    gameanalytics.addBusinessEvent {
+        currency = "USD",
+        amount = 100,
+        itemType = "boost",
+        itemId = "megaBoost",
+        cartType = "shop",
+        autoFetchReceipt = true
+    }
+end
 ``````
 
 <br><br>
