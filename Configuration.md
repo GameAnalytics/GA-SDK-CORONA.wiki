@@ -23,7 +23,7 @@ The SDK will automatically generate a user id and this is perfectly fine for alm
 Note that if you introduce this into a game that is already deployed (using the automatic id) it will start counting existing users as **new users** and your metrics will be affected. Use this from the start of the app lifetime. 
 
 ``` lua
-local gameanalytics = require 'plugin.gameanalytics'
+local gameanalytics = require 'plugin.gameanalytics_v2'
 
 gameanalytics.configureUserId( "my_custom_id" )
 ```
@@ -38,7 +38,7 @@ For certain types it is required to define a whitelist containing possible uniqu
 
 <br>
 ``` lua
-local gameanalytics = require 'plugin.gameanalytics'
+local gameanalytics = require 'plugin.gameanalytics_v2'
 
 gameanalytics.configureAvailableResourceCurrencies({"gems", "gold"});
 gameanalytics.configureAvailableResourceItemTypes({"boost", "lives"});
