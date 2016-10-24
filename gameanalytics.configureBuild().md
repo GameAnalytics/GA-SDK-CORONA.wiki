@@ -14,7 +14,7 @@ _[String](http://docs.coronalabs.com/api/type/String.html)._ The app build versi
 ### Examples
 
 ``````lua
-local gameanalytics = require 'plugin.gameanalytics'
+local gameanalytics = require 'plugin.gameanalytics_v2'
 
 gameanalytics.configureBuild( "0.1.0" )
 ``````
