@@ -21,7 +21,7 @@ _[Table](http://docs.coronalabs.com/api/type/Table.html)._ Required paramaters:
 ### Examples
 
 ``````lua
-local gameanalytics = require 'plugin.gameanalytics'
+local gameanalytics = require 'plugin.gameanalytics_v2'
 
 gameanalytics.addResourceEvent {
     flowType = "Sink",
