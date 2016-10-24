@@ -5,7 +5,7 @@ When the player then finishes the attempt a **fail** or **complete** event shoul
 
 Add a progression **start** event.
 ``` lua
-local gameanalytics = require 'plugin.gameanalytics'
+local gameanalytics = require 'plugin.gameanalytics_v2'
 
 ga.addProgressionEvent {
     progressionStatus = "Start",
