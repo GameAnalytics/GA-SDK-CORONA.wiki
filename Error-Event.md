@@ -2,7 +2,7 @@ Used to track custom error events in the game. You can group the events by sever
 
 To add a custom error event call the following function:
 ``` lua
-local gameanalytics = require 'plugin.gameanalytics'
+local gameanalytics = require 'plugin.gameanalytics_v2'
 
 gameanalytics.addErrorEvent {
     severity = "Debug",
