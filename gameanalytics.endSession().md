@@ -14,7 +14,7 @@ End an active session.
 ### Examples
 
 ``````lua
-local gameanalytics = require 'plugin.gameanalytics'
+local gameanalytics = require 'plugin.gameanalytics_v2'
 
 gameanalytics.endSession()
 ``````
