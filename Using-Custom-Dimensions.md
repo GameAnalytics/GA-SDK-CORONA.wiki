@@ -11,7 +11,7 @@ During the game it is possible to set the **active** value for each custom dimen
 
 Setting each custom dimension.
 ``` lua
-local gameanalytics = require 'plugin.gameanalytics'
+local gameanalytics = require 'plugin.gameanalytics_v2'
 
 gameanalytics.setCustomDimension01("ninja")
 gameanalytics.setCustomDimension02("dolphin")
