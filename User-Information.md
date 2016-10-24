@@ -11,21 +11,21 @@ During the game it is possible to set information about your users that will the
 <br>
 Set gender.
 ``` lua
-local gameanalytics = require 'plugin.gameanalytics'
+local gameanalytics = require 'plugin.gameanalytics_v2'
 
 gameanalytics.setGender("female")
 ```
 
 Set birthyear.
 ``` lua
-local gameanalytics = require 'plugin.gameanalytics'
+local gameanalytics = require 'plugin.gameanalytics_v2'
 
 gameanalytics.setBirthYear(1980)
 ```
 
 Set Facebook ID.
 ``` lua
-local gameanalytics = require 'plugin.gameanalytics'
+local gameanalytics = require 'plugin.gameanalytics_v2'
 
 gameanalytics.setFacebookId("123456789012345")
 ```
