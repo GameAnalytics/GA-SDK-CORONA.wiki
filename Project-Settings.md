@@ -5,7 +5,7 @@ settings =
 {
     plugins =
     {
-        ["plugin.gameanalytics"] =
+        ["plugin.gameanalytics_v2"] =
         {
             publisherId = "com.gameanalytics",
             supportedPlatforms = { iphone=true, android=true }
