@@ -5,7 +5,7 @@ The queue will execute each task sequentially. If the SDK add several tasks to t
 Consider this example with 3 calls.
 
 ``` lua
-local gameanalytics = require 'plugin.gameanalytics'
+local gameanalytics = require 'plugin.gameanalytics_v2'
 
 -- Configure build version
 gameanalytics.configureBuild("alpha 0.1.0")
