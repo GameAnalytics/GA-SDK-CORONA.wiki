@@ -14,7 +14,7 @@ _[Table](http://docs.coronalabs.com/api/type/Table.html)._ List of available dim
 ### Examples
 
 ``````lua
-local gameanalytics = require 'plugin.gameanalytics'
+local gameanalytics = require 'plugin.gameanalytics_v2'
 
 gameanalytics.configureAvailableCustomDimensions03( {"horde", "alliance"} )
 ``````
