@@ -15,7 +15,7 @@ If a current session is currently active then it will end this session and start
 ### Examples
 
 ``````lua
-local gameanalytics = require 'plugin.gameanalytics'
+local gameanalytics = require 'plugin.gameanalytics_v2'
 
 gameanalytics.startSession()
 ``````
