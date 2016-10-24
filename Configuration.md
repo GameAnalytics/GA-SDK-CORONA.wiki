@@ -9,7 +9,7 @@ The **configuration phase** happens **before initialization** is called. The ava
 
 Build is used to specify the current version of your game. Specify it using a string. Recommended to use a 3 digit version like [major].[minor].[patch] 
 ``` lua
-local gameanalytics = require 'plugin.gameanalytics'
+local gameanalytics = require 'plugin.gameanalytics_v2'
 
 gameanalytics.configureBuild( "0.1.0" )
 ```
