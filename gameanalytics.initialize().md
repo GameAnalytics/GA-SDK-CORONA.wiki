@@ -18,7 +18,7 @@ Both keys can be found by logging into your GameAnalytics account [here](https:/
 ### Examples
 
 ``````lua
-local gameanalytics = require 'plugin.gameanalytics'
+local gameanalytics = require 'plugin.gameanalytics_v2'
 
 gameanalytics.initialize {
 	gameKey = "<your_game_key_goes_here>",
