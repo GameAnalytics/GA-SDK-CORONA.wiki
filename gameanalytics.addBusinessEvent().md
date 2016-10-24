@@ -31,7 +31,7 @@ Optional parameters (for iOS):
 ## Examples
 
 ``````lua
-local gameanalytics = require 'plugin.gameanalytics'
+local gameanalytics = require 'plugin.gameanalytics_v2'
 
 -- Non-validated business event (for both Android and iOS)
 gameanalytics.addBusinessEvent {
