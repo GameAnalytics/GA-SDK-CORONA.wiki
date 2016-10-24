@@ -1,7 +1,7 @@
 Before you can send events you have to call [gameanalytics.initialize()](gameanalytics.initialize()).
 
 ``` lua
-local gameanalytics = require 'plugin.gameanalytics'
+local gameanalytics = require 'plugin.gameanalytics_v2'
 
 gameanalytics.initialize {
     gameKey = "<your_game_key_goes_here>",
@@ -24,7 +24,7 @@ Once [gameanalytics.initialize()](gameanalytics.initialize()) is called it will 
 Below is a common example of the code placed in the main activity class.
 
 ``` lua 
-local gameanalytics = require 'plugin.gameanalytics'
+local gameanalytics = require 'plugin.gameanalytics_v2'
 
 gameanalytics.setEnabledInfoLog(true)
 gameanalytics.setEnabledVerboseLog(true)
