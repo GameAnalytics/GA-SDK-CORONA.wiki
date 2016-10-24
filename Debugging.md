@@ -10,7 +10,7 @@ Short messages will be output when enabled explaining when some action is being 
 
 Enable info log when implementing the SDK - remember to **turn it off** in production!
 ``` lua
-local gameanalytics = require 'plugin.gameanalytics'
+local gameanalytics = require 'plugin.gameanalytics_v2'
 
 gameanalytics.setEnabledInfoLog(true)
 ```
@@ -27,7 +27,7 @@ Console output when each event is added (all fields) in JSON string format. This
 
 Enable verbose log when troubleshooting events.
 ``` lua
-local gameanalytics = require 'plugin.gameanalytics'
+local gameanalytics = require 'plugin.gameanalytics_v2'
 
 gameanalytics.setEnabledVerboseLog(true)
 ```
@@ -36,7 +36,7 @@ This can result in a lot of text. When troubleshooting/debugging events it is th
 
 Troubleshooting example.
 ``` lua
-local gameanalytics = require 'plugin.gameanalytics'
+local gameanalytics = require 'plugin.gameanalytics_v2'
 
  -- enable verbose log
  gameanalytics.setEnabledVerboseLog(true)
