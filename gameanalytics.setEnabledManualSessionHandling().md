@@ -16,7 +16,7 @@ _[Boolean](http://docs.coronalabs.com/api/type/Boolean.html)._  Enable or disabl
 ### Examples
 
 ``````lua
-local gameanalytics = require 'plugin.gameanalytics'
+local gameanalytics = require 'plugin.gameanalytics_v2'
 
 gameanalytics.setEnabledManualSessionHandling( true )
 ``````
