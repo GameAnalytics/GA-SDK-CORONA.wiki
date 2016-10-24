@@ -14,7 +14,7 @@ _[String](http://docs.coronalabs.com/api/type/String.html)._ The custom id. Must
 ### Examples
 
 ``````lua
-local gameanalytics = require 'plugin.gameanalytics'
+local gameanalytics = require 'plugin.gameanalytics_v2'
 
 gameanalytics.configureUserId( "my_custom_id" )
 ``````
