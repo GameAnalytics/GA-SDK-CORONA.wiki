@@ -24,8 +24,10 @@ It will then handle session end and start based on the events on that single act
 
 If your game does have multiple activities (or you just want to be in control when to start and end sessions) you can enable/disable manual session handling by calling this at any given time:
 
-``` java 
-GameAnalytics.setEnabledManualSessionHandling(true);
+``` lua
+local gameanalytics = require 'plugin.gameanalytics_v2'
+
+gameanalytics.setEnabledManualSessionHandling(true)
 ```
 
 You will then need to call **endSession** and **startSession** at the appropriate times.  
@@ -37,8 +39,10 @@ You will then need to call **endSession** and **startSession** at the appropriat
 <br>
 ###endSession()  
 
-``` java 
-GameAnalytics.endSession();
+``` lua
+local gameanalytics = require 'plugin.gameanalytics_v2'
+
+gameanalytics.endSession()
 ```
 
 This will end a session if:
@@ -49,8 +53,10 @@ This will end a session if:
 <br>
 ###startSession()  
 
-``` java 
-GameAnalytics.startSession();
+``` lua
+local gameanalytics = require 'plugin.gameanalytics_v2'
+
+gameanalytics.startSession()
 ```
 
 This will start a new session if:
