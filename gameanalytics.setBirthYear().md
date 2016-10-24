@@ -14,7 +14,7 @@ _[Number](http://docs.coronalabs.com/api/type/Number.html)._  Birth year of user
 ### Examples
 
 ``````lua
-local gameanalytics = require 'plugin.gameanalytics'
+local gameanalytics = require 'plugin.gameanalytics_v2'
 
 gameanalytics.setBirthYear( 1984 )
 ``````
