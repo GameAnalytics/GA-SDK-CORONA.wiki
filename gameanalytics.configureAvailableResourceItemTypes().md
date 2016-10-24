@@ -14,7 +14,7 @@ _[Table](http://docs.coronalabs.com/api/type/Table.html)._ List of available res
 ### Examples
 
 ``````lua
-local gameanalytics = require 'plugin.gameanalytics'
+local gameanalytics = require 'plugin.gameanalytics_v2'
 
 gameanalytics.configureAvailableResourceItemTypes( {"boost", "lives"} )
 ``````
