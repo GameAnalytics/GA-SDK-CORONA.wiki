@@ -14,7 +14,7 @@ _[String](http://docs.coronalabs.com/api/type/String.html)._  Gender of user (Pe
 ### Examples
 
 ``````lua
-local gameanalytics = require 'plugin.gameanalytics'
+local gameanalytics = require 'plugin.gameanalytics_v2'
 
 gameanalytics.setGender( "Male" )
 ``````
