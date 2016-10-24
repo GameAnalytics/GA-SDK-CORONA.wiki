@@ -14,7 +14,7 @@ _[String](http://docs.coronalabs.com/api/type/String.html)._ One of the availabl
 ### Examples
 
 ``````lua
-local gameanalytics = require 'plugin.gameanalytics'
+local gameanalytics = require 'plugin.gameanalytics_v2'
 
 gameanalytics.setCustomDimension03( "horde" )
 ``````
