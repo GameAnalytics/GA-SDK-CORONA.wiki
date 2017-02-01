@@ -9,13 +9,16 @@ During the game it is possible to set the **active** value for each custom dimen
 * Resource
 * Progression
 
-Setting each custom dimension.
+Setting each custom dimension. To reset a set custom dimension simply just set it to empsty string
 ``` lua
 local gameanalytics = require 'plugin.gameanalytics_v2'
 
 gameanalytics.setCustomDimension01("ninja")
 gameanalytics.setCustomDimension02("dolphin")
 gameanalytics.setCustomDimension03("horde")
+
+-- reset custom dimension 3
+gameanalytics.setCustomDimension03("") 
 ```
 
 Go to [gameanalytics.setCustomDimension01()](gameanalytics.setCustomDimension01()), [gameanalytics.setCustomDimension02()](gameanalytics.setCustomDimension02()) or [gameanalytics.setCustomDimension03()](gameanalytics.setCustomDimension03()) for more information on how to set a custom dimension.
