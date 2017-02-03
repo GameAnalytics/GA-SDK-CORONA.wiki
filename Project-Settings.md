@@ -1,4 +1,4 @@
-To use this plugin, add an entry into the **plugins** table of **build.settings**. When added, the build server will integrate the plugin during the build phase.
+To use this plugin, add an entry into the **plugins** table of **build.settings**. When added, the build server will integrate the plugin during the build phase. For Enterprise users please read instructions below.
 
 ``````
 settings =
@@ -26,6 +26,10 @@ android =
     },
 },
 ``````
+
+##Enterprise users
+Enterprise users need to download the latest package directly from our servers and use the included libraries for in your project.
+[![](http://public.gameanalytics.com/resources/images/sdk_doc/general/btn_download.png)](http://download.gameanalytics.com/corona/plugin.gameanalytics_vs.zip) 
 
 <br><br>
 [**NEXT &nbsp;→**](Configuration)
