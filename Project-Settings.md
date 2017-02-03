@@ -29,7 +29,7 @@ android =
 
 ##Enterprise users
 Enterprise users need to download the latest package directly from our servers and use the included libraries for in your project.
-[![](http://public.gameanalytics.com/resources/images/sdk_doc/general/btn_download.png)](http://download.gameanalytics.com/corona/plugin.gameanalytics_vs.zip) 
+[![](http://public.gameanalytics.com/resources/images/sdk_doc/general/btn_download.png)](http://download.gameanalytics.com/corona/plugin.gameanalytics_v2.zip) 
 
 <br><br>
 [**NEXT &nbsp;→**](Configuration)
