@@ -42,7 +42,7 @@ gameanalytics.configureAvailableCustomDimensions03({"horde", "alliance"});
 gameanalytics.configureBuild("0.1.0");
 
 -- Initialize
-gameanalytics.initializeWithGameKey {
+gameanalytics.initialize {
     gameKey = "[game key]", 
     gameSecret = "[secret key]")
 }
