@@ -17,7 +17,8 @@ Optional parameters (for both Android iOS):
 * **amount** ([Number](http://docs.coronalabs.com/api/type/Number.html)): amount in **cents** 
 * **receipt** ([String](http://docs.coronalabs.com/api/type/String.html)):
   * Android:
-    * Android IAP receipt, must be a string not encoded to base64 as the Android library will handle the encoding, **signature also required when used, read more [here](https://developer.android.com/google/play/billing/billing_reference.html#getBuyIntent)
+    * Android IAP receipt, must be a string not encoded to base64 as the Android library will handle the encoding 
+    * signature also required when used, read more [here](https://developer.android.com/google/play/billing/billing_reference.html#getBuyIntent)
   * iOS:
     * App Store receipt, must be base64 string, read more [here](https://developer.apple.com/library/content/releasenotes/General/ValidateAppStoreReceipt/Chapters/ValidateRemotely.html)
 
