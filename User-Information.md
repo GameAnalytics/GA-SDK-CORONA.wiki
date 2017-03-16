@@ -4,11 +4,11 @@ During the game it is possible to set information about your users that will the
 * Facebook ID
 * birthyear (age)
 
-> :information_source:<br>
-> These user values will persist cross session/game-launch.<br>
+> :information_source:
+> These user values will persist cross session/game-launch.
 > Set them to empty string to reset.
 
-<br>
+
 Set gender.
 ``` lua
 local gameanalytics = require 'plugin.gameanalytics_v2'
@@ -30,10 +30,10 @@ local gameanalytics = require 'plugin.gameanalytics_v2'
 gameanalytics.setFacebookId("123456789012345")
 ```
 
-<br>
+
 
 Go to [gameanalytics.setGender()](gameanalytics.setGender()), [gameanalytics.setBirthYear()](gameanalytics.setBirthYear()) or [gameanalytics.setFacebookId()](gameanalytics.setFacebookId()) for more information on how to use these functions.
 
+&nbsp;
 
-<br><br>
 [**NEXT &nbsp;→**](Debugging)
