@@ -48,4 +48,4 @@ gameanalytics.initialize {
 
 &nbsp;
 
-[**NEXT &nbsp;→**](About Events)
+[**NEXT &nbsp;→**](About-Events)
