@@ -86,4 +86,4 @@ This is what happens when the session is starting or ending.
 
 &nbsp;
 
-[**NEXT &nbsp;→**](Event Queue)
+[**NEXT &nbsp;→**](Event-Queue)
