@@ -4,7 +4,7 @@ The **configuration phase** happens **before initialization** is called. The ava
 - available (allowed) resource currencies
 - available (allowed) resource item types
 
-<br>
+
 **Build**
 
 Build is used to specify the current version of your game. Specify it using a string. Recommended to use a 3 digit version like [major].[minor].[patch] 
@@ -14,7 +14,7 @@ local gameanalytics = require 'plugin.gameanalytics_v2'
 gameanalytics.configureBuild( "0.1.0" )
 ```
 
-<br>
+
 **User id**
 
 The SDK will automatically generate a user id and this is perfectly fine for almost all cases. Sometimes it is useful to supply this user_id manually - for example if you download raw data for processing and need to match your internal user id (could be a database index on your user table) to the data collected through GameAnalytics. 
@@ -27,16 +27,16 @@ local gameanalytics = require 'plugin.gameanalytics_v2'
 
 gameanalytics.configureUserId( "my_custom_id" )
 ```
-<br>
+
 **Specifying allowed values**
 
 For certain types it is required to define a whitelist containing possible unique values during the configuration phase. When the SDK is being used (after initialization) **only the specified values** will be allowed. **20** values are allowed for each list.
 
-<br>
-> :information_source: <br>
+
+> :information_source:
 > Processing many unique dimension values can be taxing for our servers. A few games with a poor implementation can seriously increase our cost and affect stability. Games will be blocked if they submit too many unique dimension values. We have this configuration requirement to guide users into planning what dimension values can be used.
 
-<br>
+
 ``` lua
 local gameanalytics = require 'plugin.gameanalytics_v2'
 
@@ -47,9 +47,10 @@ gameanalytics.configureAvailableCustomDimensions01({"ninja", "samurai"});
 gameanalytics.configureAvailableCustomDimensions02({"whale", "dolphin"});
 gameanalytics.configureAvailableCustomDimensions03({"horde", "alliance"});
 ```
-<br>
+
 >:information_source:  
 > Each **resource currency** string should only contain [A-Za-z] characters.  
 
-<br><br>
+&nbsp;
+
 [**NEXT &nbsp;→**](Initializing)
