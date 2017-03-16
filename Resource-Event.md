@@ -1,6 +1,6 @@
 Resource events are used to register the flow of your in-game economy (virtual currencies) - the **Sink** (subtract) and the **Source** (add) for each virtual currency.
 
->:information_source:  <br>
+>:information_source:  
 >Before calling the resource event it is needed to specify what discrete values can be used for currencies and item types in the [Configuration phase](Configuration).
 
 
@@ -67,15 +67,16 @@ gameanalytics.addResourceEvent {
 
 Go to [gameanalytics.addResourceEvent()](gameanalytics.addResourceEvent()) for more information on how to send a resource event.
 
-<br>
-> :warning:<br>
-> Be carefull to **not** call the resource event too often ! <br>
-> <br>
+
+> :warning:
+> Be carefull to **not** call the resource event too often ! 
+> 
 > In a game where the user collect coins fairly fast you should **not** call a Source event on each pickup. Instead you should count the coins and send a single Source event when the user either complete or fail the level.
 
-<br>
+
 > :information_source:  
 > For more information on the resource event go [here](http://www.gameanalytics.com/docs/ga-data/) .
 
-<br><br>
-[**NEXT &nbsp;→**](Progression Event)
+&nbsp;
+
+[**NEXT &nbsp;→**](Progression-Event)
