@@ -6,7 +6,7 @@ Business events are used to track in-app purchases with real money.
 >  
 > GameAnalytics provide the option of **receipt validation** for each purchase sent to GA servers. This process can ensure that revenue metrics reflect the actual spending in your game.
 
->:warning: <br>
+>:warning: 
 > Some configuration is needed before receipt validation will be active.  
 > Read information about validation and requirements for different platforms [here](http://www.gameanalytics.com/docs/purchase-validation).
 
@@ -16,5 +16,6 @@ Receipt validation in Corona is supported for the following stores.
 
 Go to [gameanalytics.addBusinessEvent()](gameanalytics.addBusinessEvent()) to see how to send a business event.
 
-<br><br>
-[**NEXT &nbsp;→**](Resource Event)
+&nbsp;
+
+[**NEXT &nbsp;→**](Resource-Event)
