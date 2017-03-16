@@ -5,8 +5,9 @@ Please create a [support ticket](http://support.gameanalytics.com/hc/en-us/reque
 * confusing features or UI
 * great ideas!
 
-<br>
+
 We hope you enjoy our service!
 
-<br><br>
+&nbsp;
+
 [**NEXT &nbsp;→**](Available Functions)
