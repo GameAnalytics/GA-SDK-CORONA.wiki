@@ -1,9 +1,9 @@
 Every game is special. Therefore some needed events might not be covered by our [other event types](About Events). The **design event** is available for you to add your own event-id hierarchy. 
 
->:information_source:<br>
+>:information_source:
 > Please note that custom dimensions and progression filters will not be added on design and error events. Therefore you cannot (at the moment) filter by these when viewing design or error metrics.
 
-<br>
+
 To add a design event call the following method.
 ``` lua
 local gameanalytics = require 'plugin.gameanalytics_v2'
@@ -26,11 +26,10 @@ gameanalytics.addDesignEvent {
 GameAnalytics.addDesignEventWithEventId("BossFights:FireLord:KillTimeUsed", 234);
 ```
 
-<br>
 
 Go to [gameanalytics.addDesignEvent()](gameanalytics.addDesignEvent()) for more information on how to send a resource event.
 
-<br>
+
 > :warning:  
 > It is important to not generate an excessive amount of unique nodes possible in the event hierarchy tree.  
 >
@@ -46,10 +45,11 @@ Go to [gameanalytics.addDesignEvent()](gameanalytics.addDesignEvent()) for more 
 >  
 > The maximum amount of unique nodes generated should be around 10k.  
 
-<br>
+
 > :information_source:  
-> Please read our event guide [here](http://www.gameanalytics.com/docs/ga-data/).<br>
+> Please read our event guide [here](http://www.gameanalytics.com/docs/ga-data/).
 > You will get the most benefit of GameAnalytics when understanding **what** and **how** to track.
 
-<br><br>
-[**NEXT &nbsp;→**](Using Custom Dimensions)
+&nbsp;
+
+[**NEXT &nbsp;→**](Using-Custom-Dimensions)
