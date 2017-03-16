@@ -9,13 +9,13 @@ gameanalytics.addErrorEvent {
     message = "Something went bad in some of the smelly code!"
 }
 ```
-<br>
 
 Go to [gameanalytics.addErrorEvent()](gameanalytics.addErrorEvent()) for more information on how to send an error event.
  
-<br>
+
 > :information_source:  
 > For more information on the error event go [here](http://www.gameanalytics.com/docs/ga-data/).
 
-<br><br>
-[**NEXT &nbsp;→**](Design Event)
+&nbsp;
+
+[**NEXT &nbsp;→**](Design-Event)
