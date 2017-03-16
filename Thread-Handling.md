@@ -15,8 +15,8 @@ gameanalytics.initialize("12341234123412341234123412341234", "123412341234123412
 gameanalytics.addDesignEvent("Some:Event")
 ``` 
 
-The configureBuild is required to be called **before initialize** is completely finished. The design event call is required **after initialize** is finished. The queuing will make sure that each task is completely finished before proceeding to the next one.
+The configureBuild is required to be called **before initialize** is completely finished. The design event call is required **after initialise** is finished. The queuing will make sure that each task is completely finished before proceeding to the next one.
 
 
-<br><br>
-[**NEXT &nbsp;→**](There is more!)
+
+[**NEXT &nbsp;→**](There-is-more!)
