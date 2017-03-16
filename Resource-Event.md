@@ -69,7 +69,7 @@ Go to [gameanalytics.addResourceEvent()](gameanalytics.addResourceEvent()) for m
 
 
 > :warning:
-> Be carefull to **not** call the resource event too often ! 
+> Be careful to **not** call the resource event too often ! 
 > 
 > In a game where the user collect coins fairly fast you should **not** call a Source event on each pickup. Instead you should count the coins and send a single Source event when the user either complete or fail the level.
 
