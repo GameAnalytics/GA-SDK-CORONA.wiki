@@ -2,12 +2,12 @@ Enable the [Info Log](Debugging) to verify that events are being sent from your 
 
 Events submitted should register after a minor delay in our realtime dashboard in the [GameAnalytics tool](go.gameanalytics.com).
 
-![](http://public.gameanalytics.com/resources/images/sdk_doc/general/realtime_bar_android.png)
+![](https://s3.amazonaws.com/public.gameanalytics.com/resources/images/sdk_doc/corona/corona.png)
 
-<br>
-> :information_source:<br>
+
+> :information_source:
 > Read more about the [realtime dashboard](http://www.gameanalytics.com/docs/real-time) and our [data processing](http://www.gameanalytics.com/docs/faq/).
  
 
-<br><br>
-[**NEXT &nbsp;→**](Session Handling)
+
+[**NEXT &nbsp;→**](Session-Handling)
