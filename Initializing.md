@@ -9,18 +9,16 @@ gameanalytics.initialize {
 }
 ``` 
 
-<br>
 
 >:bulb:  
-> Don't have any keys yet?<br>
-> Head over [here](http://go.gameanalytics.com/signup) and register your game at the GameAnalytics website!
+> Don't have any keys yet?> Head over [here](http://go.gameanalytics.com/signup) and register your game at the GameAnalytics website!
 
-<br>
+
 ## Session
 Once [gameanalytics.initialize()](gameanalytics.initialize()) is called it will **start the first session** and automatically handle session changes based on activity events. Read more about sessions [here](Session Handling) including **manual session handling**.
 
-<br>
-##Example
+
+## Example
 Below is a common example of the code placed in the main activity class.
 
 ``` lua 
@@ -48,5 +46,6 @@ gameanalytics.initialize {
 }
 ```
 
-<br><br>
+&nbsp;
+
 [**NEXT &nbsp;→**](About Events)
