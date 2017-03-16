@@ -52,5 +52,6 @@ gameanalytics.addDesignEvent {
 
 Go to [gameanalytics.setEnabledInfoLog()](gameanalytics.setEnabledInfoLog()) or [gameanalytics.setEnabledVerboseLog()](gameanalytics.setEnabledVerboseLog()) for more information on how to use these functions.
 
-<br><br>
-[**NEXT &nbsp;→**](Verify Implementation)
+&nbsp;
+
+[**NEXT &nbsp;→**](Verify-Implementation)
