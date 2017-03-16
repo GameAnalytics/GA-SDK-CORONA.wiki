@@ -8,6 +8,6 @@ Events submitted should register after a minor delay in our realtime dashboard i
 > :information_source:
 > Read more about the [realtime dashboard](http://www.gameanalytics.com/docs/real-time) and our [data processing](http://www.gameanalytics.com/docs/faq/).
  
-
+&nbsp;
 
 [**NEXT &nbsp;→**](Session-Handling)
