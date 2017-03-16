@@ -10,4 +10,4 @@ We hope you enjoy our service!
 
 &nbsp;
 
-[**NEXT &nbsp;→**](Available Functions)
+[**NEXT &nbsp;→**](Available-Functions)
