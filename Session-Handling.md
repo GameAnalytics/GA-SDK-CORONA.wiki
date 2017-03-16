@@ -1,12 +1,12 @@
 By default the SDK will handle session start/end **automatically**, but it is also possible to **manually control** this yourself.
 
-<br>
+
 > :warning: 
-> <br>Be aware that the initialization will **always** automatically start the first session even with manual session handling. **If you are using ads** in your game there is a big possibility that the onPause() and onStop() events will be triggered when the ads are showing which will interfere with the session length for information on how to fix this to look [here](https://github.com/GameAnalytics/GA-SDK-ANDROID/wiki/Session-Handling#handling-ads-and-preserve-correct-session-length)
+> Be aware that the initialization will **always** automatically start the first session even with manual session handling. **If you are using ads** in your game there is a big possibility that the onPause() and onStop() events will be triggered when the ads are showing which will interfere with the session length for information on how to fix this to look [here](https://github.com/GameAnalytics/GA-SDK-ANDROID/wiki/Session-Handling#handling-ads-and-preserve-correct-session-length)
 
 
-<br>
-##Automatic session handling
+
+## Automatic session handling
 The automatic session handling will track the focused time the user is spending in your game - from game launch to the user leaving the game.
 
 **session start**  
@@ -17,7 +17,7 @@ A session will end **once the game is going to homescreen** (or is not visible a
 
 It will end the session at once if the application received the **onStop** event from the **game activity**. It can also end the session if **onPause** event was received and 90 seconds have passed (sometimes only the **onPause** will trigger even though the user left the app).
 
-##Manual session handling
+## Manual session handling
 The automatic session handling only works if the game is contained in **one activity**.  
 
 It will then handle session end and start based on the events on that single activity. This behavior is common (having one activity) but some games define multiple activities and this automatic session handling will not work in an optimal way.  
@@ -33,11 +33,11 @@ gameanalytics.setEnabledManualSessionHandling(true)
 You will then need to call **endSession** and **startSession** at the appropriate times.  
 
 > :warning: 
-> <br>With manual session handling it is recommended to also call **endSession** when the game activity event **onStop** is fired. This will ensure a correct session close when users click the home or on/off button.  
+> With manual session handling it is recommended to also call **endSession** when the game activity event **onStop** is fired. This will ensure a correct session close when users click the home or on/off button.  
 
 
-<br>
-###endSession()  
+
+### endSession()  
 
 ``` lua
 local gameanalytics = require 'plugin.gameanalytics_v2'
@@ -51,7 +51,7 @@ This will end a session if:
 - SDK is initialized (initialize will start a session automatically)
 
 <br>
-###startSession()  
+### startSession()  
 
 ``` lua
 local gameanalytics = require 'plugin.gameanalytics_v2'
@@ -65,12 +65,12 @@ This will start a new session if:
 
 If a current session is active then it will **end the current session and start a new one**.  
 
-###Handling ads and preserve correct session length
+### Handling ads and preserve correct session length
 Ads will most likely trigger onPause() and onStop() which will interfere with the session length of the game. To prevent this you need to use manual session handling at least when you are about to show ads. 
 
 If you are already using manual session handling from the beginning of your game then you don't need to worry about this.
 
-<br>
+
 ## Behind the scenes
 This is what happens when the session is starting or ending.  
 
@@ -85,6 +85,6 @@ This is what happens when the session is starting or ending.
  2. Add a session_end event.
  3. Submit queued events.
 
+&nbsp;
 
-<br>
 [**NEXT &nbsp;→**](Event Queue)
