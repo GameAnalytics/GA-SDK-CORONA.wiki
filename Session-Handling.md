@@ -50,7 +50,6 @@ This will end a session if:
 - a session **is active**
 - SDK is initialized (initialize will start a session automatically)
 
-<br>
 ### startSession()  
 
 ``` lua
