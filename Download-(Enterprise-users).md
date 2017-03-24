@@ -4,4 +4,4 @@ Enterprise users need to download the latest package directly from our servers. 
 
 &nbsp;
 
-[**NEXT &nbsp;→**](Configuration)
+[**NEXT &nbsp;→**](Project-Settings-(non-Enterprise-users))
