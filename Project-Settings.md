@@ -1,4 +1,4 @@
-To use this plugin, add an entry into the **plugins** table of **build.settings**. When added, the build server will integrate the plugin during the build phase. For Enterprise users please read instructions below.
+To use this plugin for **non-Enterprise** users, add an entry into the **plugins** table of **build.settings**. When added, the build server will integrate the plugin during the build phase. For Enterprise users please read instructions below.
 
 ``````
 settings =
