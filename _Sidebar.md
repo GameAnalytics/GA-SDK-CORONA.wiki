@@ -2,7 +2,7 @@
   
 SETUP
 ----------------------------------
-- [Project Settings](Project-Settings)
+- [Project Settings (non-Enterprise users)](Project-Settings-(non-Enterprise-users))
 
 INITIALIZE SDK
 ----------------------------------
