@@ -11,7 +11,7 @@ Used to track any type of design event that you want to measure i.e. GUI element
 
 #### options <sup>(required)</sup>
 _[Table](http://docs.coronalabs.com/api/type/Table.html)._ Required paramaters: 
-* **eventId** ([String](http://docs.coronalabs.com/api/type/String.html)): The event string can have 1 to 5 parts. The parts are separated by ':' with a max length of 64 each. e.g. "world1:kill:robot:laser" 
+* **eventId** ([String](http://docs.coronalabs.com/api/type/String.html)): The event string can have 1 to 5 parts. The parts are separated by ':' with a max length of 64 each. e.g. `"world1:kill:robot:laser"` 
 
 Optional parameters: 
 * **value** ([Number](http://docs.coronalabs.com/api/type/Number.html)): number value of event
