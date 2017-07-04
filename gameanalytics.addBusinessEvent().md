@@ -22,7 +22,7 @@ Optional parameters (for both Android iOS):
   * iOS:
     * App Store receipt, must be base64 string, read more [here](https://developer.apple.com/library/content/releasenotes/General/ValidateAppStoreReceipt/Chapters/ValidateRemotely.html)
 
-###Android receipt json schema
+### Android receipt json schema
 
 ```
 {
