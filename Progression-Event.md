@@ -7,7 +7,7 @@ Add a progression **start** event.
 ``` lua
 local gameanalytics = require 'plugin.gameanalytics_v2'
 
-ga.addProgressionEvent {
+gameanalytics.addProgressionEvent {
     progressionStatus = "Start",
     progression01 = "world01",
     progression02 = "stage01",
