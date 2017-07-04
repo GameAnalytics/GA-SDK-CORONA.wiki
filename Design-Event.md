@@ -23,7 +23,6 @@ gameanalytics.addDesignEvent {
     eventId = "BossFights:FireLord:KillTimeUsed",
     value = 234
 }
-GameAnalytics.addDesignEventWithEventId("BossFights:FireLord:KillTimeUsed", 234);
 ```
 
 
